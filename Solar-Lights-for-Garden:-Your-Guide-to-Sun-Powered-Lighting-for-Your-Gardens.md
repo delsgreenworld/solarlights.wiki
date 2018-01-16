@@ -1,0 +1,14 @@
+![solar lights](https://energy.gov/sites/prod/files/styles/borealis_default_hero_respondxl/public/outdoor_solar_14772849.jpg)
+Solar lights for garden are environment friendly and they do not require additional wiring and do not come with electricity bills. There are stylish and inexpensive sun powered light options that can efficiently serve your outdoor lighting needs. You can buy such fixtures either from the nearest home improvement store in your area or online.
+
+Solar lights for garden can be used to add charm and enhance the mood in your yard. These sun powered lights have solar panels that gather energy from the sun. The energy are then stored in rechargeable batteries. LED lamps are used to emit the light powered by the stored solar energy. These fixtures can emit light for approximately 8 to 10 hours on fully charged batteries.
+
+[Outdoor solar path lights](https://www.powerhousefan.com/best-outdoor-solar-lights-top-picks-reviews/) are very easy to install and maintain and they come in different shapes and designs so you are sure to find one that fits your taste and budget. There are hanging solar lights, deck lights, stake lighting, garden spot lights and step lights. When buying sun powered light fixtures for your garden, the things you must consider include the brightness of the light, light sensors, solar panels, installation and placement.
+
+Often, solar lights for garden are used to supplement other outdoor lights and they can turn out to emit very mild illumination. For extra brightness, you can go for fixtures with two LEDs or those that come with fluorescent bulbs. Make sure to set up the lights in an area that gets adequate light from the sun during the day.
+
+There are solar lights for garden that are equipped with sensors that can detect sunrise and sunset and can automatically turn on and off. As installation of these fixtures is easy, one doesn’t have to employ the help of an electrician. Often, all you need to do is stake the light into the ground or attach it to a post. You even have complete freedom in decorating your flower beds and water fountains with these sun powered lights.
+
+Solar lights for garden were previously found to give off insufficient lighting and are dim and low powered however they have now been developed in countries like Japan, China and the U.S. In countries with cold winters though, there may not be sufficient sunlight to provide energy for the effective functioning of these types of lighting fixtures.
+
+Solar lights for garden come in a variety of colors so you can truly add to your yard’s ambience. These fixtures can enhance the effects of pool sides, fountains and ponds at night. Solar lights for garden can even be used for security purposes and not only for decorations.
